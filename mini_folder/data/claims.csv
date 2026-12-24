@@ -1,0 +1,101 @@
+claim_id,policy_type,claim_amount,incident_date,filed_date,documents,description
+CLM1001,Home,190397.36,2025-02-27,2025-02-22,Damage Photos; Insurance Policy; Property Ownership Proof,Patient admitted to hospital due to severe fever.
+CLM1002,Home,475603.58,2025-10-07,2025-10-10,FIR; Property Ownership Proof; Insurance Policy; Repair Estimate; Damage Photos,Car collided with another vehicle.
+CLM1003,Home,367337.0,2025-11-05,2025-11-06,Damage Photos; FIR; Property Ownership Proof; Insurance Policy; Repair Estimate,Vehicle damaged in a road accident.
+CLM1004,Motor,301335.95,2025-08-05,2025-08-16,Vehicle Registration; Insurance Policy; FIR,Patient admitted to hospital due to severe fever.
+CLM1005,Motor,82229.23,2025-07-14,2025-07-18,Repair Estimate; Insurance Policy; Driving License,Patient underwent emergency surgery.
+CLM1006,Home,82217.29,2025-03-05,2025-04-04,Property Ownership Proof; Repair Estimate; FIR; Damage Photos,Claimant reported unexpected medical expenses.
+CLM1007,Motor,33751.39,2025-02-05,2025-02-07,Repair Estimate; Driving License,Car collided with another vehicle.
+CLM1008,Motor,433757.19,2025-07-14,2025-07-23,Repair Estimate; Vehicle Registration; FIR; Insurance Policy,Car collided with another vehicle.
+CLM1009,Home,302551.93,2025-05-17,2025-06-09,Insurance Policy,House damaged due to heavy rainfall.
+CLM1010,Home,355495.93,2025-05-06,2025-05-12,FIR; Repair Estimate; Insurance Policy; Property Ownership Proof,Property suffered damage due to a fire incident.
+CLM1011,Motor,15189.32,2025-04-28,2025-05-25,Repair Estimate,Vehicle damaged while parked outside.
+CLM1012,Health,485105.38,2025-02-03,2025-02-10,Prescription; Discharge Summary; Insurance Policy; Diagnostic Reports; Medical Bills,Patient underwent emergency surgery.
+CLM1013,Motor,417059.11,2025-05-16,2025-05-21,Insurance Policy; Repair Estimate,Claimant reported unexpected medical expenses.
+CLM1014,Health,110107.86,2025-10-26,2025-11-08,Discharge Summary; Insurance Policy; Prescription,Patient underwent emergency surgery.
+CLM1015,Motor,95003.36,2025-01-25,2025-02-22,Vehicle Registration,House damaged due to heavy rainfall.
+CLM1016,Home,95785.23,2025-08-05,2025-08-25,FIR,Vehicle damaged while parked outside.
+CLM1017,Home,155599.91,2025-08-28,2025-09-14,Insurance Policy; Property Ownership Proof; Repair Estimate,Patient admitted to hospital due to severe fever.
+CLM1018,Home,264754.43,2025-10-02,2025-10-27,Repair Estimate; Property Ownership Proof; Damage Photos,Vehicle damaged while parked outside.
+CLM1019,Motor,218812.78,2025-08-21,2025-08-22,Insurance Policy; Vehicle Registration; Repair Estimate,Patient admitted to hospital due to severe fever.
+CLM1020,Home,149158.42,2025-06-02,2025-06-29,Insurance Policy; Damage Photos; Property Ownership Proof; FIR; Repair Estimate,Water leakage caused damage to the house.
+CLM1021,Home,307867.18,2025-01-01,2025-01-21,FIR; Property Ownership Proof; Insurance Policy,Property suffered damage due to a fire incident.
+CLM1022,Health,74049.46,2025-05-03,2025-05-05,Insurance Policy; Medical Bills,Patient admitted to hospital due to severe fever.
+CLM1023,Home,149611.6,2025-09-06,2025-10-03,Insurance Policy,House damaged due to heavy rainfall.
+CLM1024,Motor,186349.11,2025-12-04,2025-12-20,Vehicle Registration; Repair Estimate; FIR; Insurance Policy; Driving License,Water leakage caused damage to the house.
+CLM1025,Home,230754.64,2025-04-13,2025-05-06,FIR; Repair Estimate; Damage Photos,Water leakage caused damage to the house.
+CLM1026,Health,393662.1,2025-03-03,2025-03-11,Medical Bills; Prescription,Vehicle damaged in a road accident.
+CLM1027,Home,103838.52,2025-10-11,2025-10-19,Damage Photos; Property Ownership Proof; FIR; Repair Estimate; Insurance Policy,Patient admitted to hospital due to severe fever.
+CLM1028,Motor,259546.05,2025-06-19,2025-06-22,Vehicle Registration; Repair Estimate; FIR; Insurance Policy; Driving License,Water leakage caused damage to the house.
+CLM1029,Motor,298245.21,2025-10-20,2025-11-08,Vehicle Registration; FIR; Insurance Policy; Driving License,Patient admitted to hospital due to severe fever.
+CLM1030,Motor,27992.95,2025-12-04,2025-12-18,FIR; Insurance Policy; Vehicle Registration,Vehicle damaged in a road accident.
+CLM1031,Home,305734.7,2025-12-01,2025-12-22,Property Ownership Proof,Vehicle damaged while parked outside.
+CLM1032,Home,89409.44,2025-06-23,2025-07-19,Damage Photos,Car collided with another vehicle.
+CLM1033,Motor,37200.54,2025-10-02,2025-10-17,FIR; Vehicle Registration,Medical treatment required after an accident.
+CLM1034,Health,474698.34,2025-05-08,2025-06-05,Diagnostic Reports,Water leakage caused damage to the house.
+CLM1035,Motor,482987.86,2025-01-26,2025-02-16,Driving License; Insurance Policy; FIR; Repair Estimate; Vehicle Registration,Patient underwent emergency surgery.
+CLM1036,Health,405156.69,2025-04-20,2025-05-18,Medical Bills; Discharge Summary; Diagnostic Reports; Insurance Policy,Vehicle damaged while parked outside.
+CLM1037,Health,155783.82,2025-08-21,2025-08-31,Insurance Policy; Diagnostic Reports; Medical Bills; Prescription,Medical treatment required after an accident.
+CLM1038,Motor,53347.7,2025-01-30,2025-02-18,Driving License; Repair Estimate; Insurance Policy; FIR; Vehicle Registration,Water leakage caused damage to the house.
+CLM1039,Home,343695.35,2025-03-22,2025-03-24,Property Ownership Proof; Damage Photos; Insurance Policy; Repair Estimate; FIR,Vehicle damaged while parked outside.
+CLM1040,Motor,222875.48,2025-10-19,2025-10-27,Insurance Policy; Driving License; Repair Estimate; FIR; Vehicle Registration,Claimant reported unexpected medical expenses.
+CLM1041,Home,65408.93,2025-09-25,2025-10-06,Damage Photos; Repair Estimate; Property Ownership Proof,Medical treatment required after an accident.
+CLM1042,Health,250112.57,2025-03-09,2025-03-31,Diagnostic Reports; Prescription; Medical Bills,Vehicle damaged in a road accident.
+CLM1043,Health,22022.32,2025-11-15,2025-12-04,Medical Bills,Water leakage caused damage to the house.
+CLM1044,Motor,455113.6,2025-09-17,2025-09-26,Repair Estimate; Driving License,Car collided with another vehicle.
+CLM1045,Health,133096.09,2025-05-26,2025-06-01,Insurance Policy; Prescription; Diagnostic Reports; Medical Bills,Water leakage caused damage to the house.
+CLM1046,Health,332948.53,2025-12-06,2025-12-10,Prescription; Medical Bills,Patient admitted to hospital due to severe fever.
+CLM1047,Home,159296.98,2025-10-11,2025-10-16,Repair Estimate; Damage Photos; Insurance Policy,Property suffered damage due to a fire incident.
+CLM1048,Motor,262433.67,2025-11-21,2025-12-19,Insurance Policy; FIR; Vehicle Registration,Vehicle damaged in a road accident.
+CLM1049,Motor,275621.59,2025-11-21,2025-12-05,Driving License; Insurance Policy; Vehicle Registration,House damaged due to heavy rainfall.
+CLM1050,Home,96502.96,2025-05-15,2025-05-21,Insurance Policy; FIR; Repair Estimate; Property Ownership Proof,Patient admitted to hospital due to severe fever.
+CLM1051,Motor,484944.39,2025-03-18,2025-04-05,Repair Estimate,Claimant reported unexpected medical expenses.
+CLM1052,Home,388690.75,2025-03-17,2025-03-31,Property Ownership Proof; Repair Estimate,Property suffered damage due to a fire incident.
+CLM1053,Motor,470051.98,2025-07-03,2025-07-10,Driving License; Repair Estimate,Water leakage caused damage to the house.
+CLM1054,Health,447939.54,2025-11-14,2025-12-08,Discharge Summary; Insurance Policy,House damaged due to heavy rainfall.
+CLM1055,Health,300960.49,2025-01-13,2025-01-19,Diagnostic Reports; Discharge Summary; Insurance Policy,House damaged due to heavy rainfall.
+CLM1056,Home,461327.75,2025-02-25,2025-03-10,FIR,Car collided with another vehicle.
+CLM1057,Motor,48803.79,2025-08-24,2025-09-05,Vehicle Registration; Insurance Policy; Driving License,Car collided with another vehicle.
+CLM1058,Health,102011.52,2025-06-18,2025-06-27,Prescription,Property suffered damage due to a fire incident.
+CLM1059,Home,27387.51,2025-09-18,2025-10-01,Repair Estimate; Property Ownership Proof; FIR; Damage Photos; Insurance Policy,Claimant reported unexpected medical expenses.
+CLM1060,Health,166038.51,2025-01-20,2025-01-24,Diagnostic Reports; Prescription; Insurance Policy; Discharge Summary; Medical Bills,Claimant reported unexpected medical expenses.
+CLM1061,Home,197395.26,2025-03-01,2025-03-14,Damage Photos; Repair Estimate; Property Ownership Proof; Insurance Policy; FIR,Water leakage caused damage to the house.
+CLM1062,Home,139317.77,2025-12-10,2025-12-17,FIR; Property Ownership Proof; Repair Estimate,Property suffered damage due to a fire incident.
+CLM1063,Home,415225.07,2025-06-10,2025-07-02,Repair Estimate,Water leakage caused damage to the house.
+CLM1064,Health,181592.9,2025-12-08,2025-12-22,Diagnostic Reports; Prescription; Insurance Policy,House damaged due to heavy rainfall.
+CLM1065,Motor,144062.58,2025-08-04,2025-08-26,Vehicle Registration; Repair Estimate; Insurance Policy; Driving License,Medical treatment required after an accident.
+CLM1066,Health,273634.56,2025-04-18,2025-05-02,Insurance Policy; Prescription; Discharge Summary; Diagnostic Reports; Medical Bills,Car collided with another vehicle.
+CLM1067,Home,74757.49,2025-08-31,2025-09-26,Property Ownership Proof; Repair Estimate,Water leakage caused damage to the house.
+CLM1068,Home,402087.51,2025-11-21,2025-12-11,Property Ownership Proof; Damage Photos; Repair Estimate,Medical treatment required after an accident.
+CLM1069,Motor,41902.57,2025-04-12,2025-04-17,Driving License,Car collided with another vehicle.
+CLM1070,Health,493509.03,2025-11-09,2025-12-07,Diagnostic Reports,Vehicle damaged while parked outside.
+CLM1071,Home,387261.16,2025-10-22,2025-10-29,FIR; Insurance Policy; Property Ownership Proof; Repair Estimate,Vehicle damaged in a road accident.
+CLM1072,Motor,103364.26,2025-08-06,2025-08-14,Insurance Policy; FIR,Vehicle damaged in a road accident.
+CLM1073,Home,7733.45,2025-05-08,2025-06-07,FIR,House damaged due to heavy rainfall.
+CLM1074,Health,408653.41,2025-12-08,2025-12-25,Insurance Policy; Prescription; Discharge Summary; Diagnostic Reports; Medical Bills,House damaged due to heavy rainfall.
+CLM1075,Home,354894.39,2025-09-01,2025-09-16,Damage Photos; Repair Estimate; FIR,Patient underwent emergency surgery.
+CLM1076,Home,365858.55,2025-05-03,2025-05-12,Property Ownership Proof; Repair Estimate; Insurance Policy; Damage Photos,Property suffered damage due to a fire incident.
+CLM1077,Health,386778.82,2025-10-04,2025-10-07,Discharge Summary; Insurance Policy,Vehicle damaged while parked outside.
+CLM1078,Home,41652.1,2025-03-20,2025-04-12,Property Ownership Proof; FIR,Vehicle damaged while parked outside.
+CLM1079,Health,182440.54,2025-10-05,2025-10-20,Medical Bills; Discharge Summary; Diagnostic Reports; Prescription,Claimant reported unexpected medical expenses.
+CLM1080,Home,62355.18,2025-01-11,2025-02-08,FIR; Insurance Policy; Property Ownership Proof; Damage Photos; Repair Estimate,Vehicle damaged while parked outside.
+CLM1081,Health,432236.2,2025-10-03,2025-10-27,Insurance Policy; Discharge Summary; Diagnostic Reports; Medical Bills; Prescription,Vehicle damaged while parked outside.
+CLM1082,Health,313532.57,2025-01-15,2025-01-28,Diagnostic Reports; Discharge Summary; Insurance Policy,House damaged due to heavy rainfall.
+CLM1083,Home,168794.52,2025-10-01,2025-10-02,Insurance Policy; Property Ownership Proof; FIR; Damage Photos,House damaged due to heavy rainfall.
+CLM1084,Health,36461.38,2025-04-04,2025-04-06,Diagnostic Reports; Prescription; Medical Bills,Patient underwent emergency surgery.
+CLM1085,Health,158936.25,2025-06-22,2025-07-17,Prescription; Diagnostic Reports; Discharge Summary; Medical Bills,Patient underwent emergency surgery.
+CLM1086,Motor,165965.74,2025-10-04,2025-10-06,Vehicle Registration; Driving License; Repair Estimate,Vehicle damaged in a road accident.
+CLM1087,Motor,366155.06,2025-05-07,2025-05-14,Insurance Policy,House damaged due to heavy rainfall.
+CLM1088,Motor,320590.95,2025-03-06,2025-03-22,Insurance Policy,Car collided with another vehicle.
+CLM1089,Health,444170.31,2025-05-12,2025-06-06,Discharge Summary; Medical Bills; Diagnostic Reports,Medical treatment required after an accident.
+CLM1090,Motor,238746.39,2025-10-24,2025-10-25,Insurance Policy; FIR; Vehicle Registration,Car collided with another vehicle.
+CLM1091,Motor,64199.15,2025-10-31,2025-11-23,Driving License; Repair Estimate,Claimant reported unexpected medical expenses.
+CLM1092,Motor,358056.17,2025-10-17,2025-11-12,Repair Estimate,Water leakage caused damage to the house.
+CLM1093,Health,381588.6,2025-12-05,2025-12-17,Insurance Policy,Property suffered damage due to a fire incident.
+CLM1094,Motor,282832.21,2025-08-04,2025-08-31,Driving License; FIR; Vehicle Registration; Repair Estimate,House damaged due to heavy rainfall.
+CLM1095,Health,386628.75,2025-04-01,2025-04-25,Prescription; Diagnostic Reports; Discharge Summary; Insurance Policy; Medical Bills,Property suffered damage due to a fire incident.
+CLM1096,Motor,249428.82,2025-02-14,2025-02-23,Vehicle Registration; FIR; Repair Estimate; Insurance Policy,Property suffered damage due to a fire incident.
+CLM1097,Motor,263752.75,2025-09-11,2025-10-09,Vehicle Registration; FIR; Driving License,Property suffered damage due to a fire incident.
+CLM1098,Health,216632.8,2025-06-24,2025-07-03,Prescription; Medical Bills; Insurance Policy; Diagnostic Reports; Discharge Summary,Car collided with another vehicle.
+CLM1099,Home,17582.47,2025-07-28,2025-08-13,Damage Photos; FIR; Repair Estimate; Insurance Policy; Property Ownership Proof,Vehicle damaged in a road accident.
+CLM1100,Motor,58406.26,2025-05-31,2025-06-08,Vehicle Registration; Repair Estimate; FIR; Insurance Policy,Patient underwent emergency surgery.
